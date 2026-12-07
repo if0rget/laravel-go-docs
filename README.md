@@ -54,4 +54,8 @@ GLOSSARY.md          术语表
 
 ## 说明
 
-本仓库的译文为机器翻译后经结构校验的版本，尚未逐页人工审校。Laravel 是 Taylor Otwell 的商标，文档原文版权归 Laravel 所有。
+本仓库的译文为机器翻译后经结构校验的版本，尚未逐页人工审校。
+
+## 许可证
+
+译文以 [MIT 许可证](LICENSE.md)发布，与 [Laravel for Go 框架](https://github.com/laravel/go)保持一致。文档原文版权归 Laravel Holdings Inc. 所有。
