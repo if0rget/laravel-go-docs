@@ -7,7 +7,7 @@
 
 ## 开始阅读
 
-从目录页进入：[0.x/documentation.md](0.x/documentation.md)
+从目录页进入：[0.x/readme.md](0.x/readme.md)
 
 常用入口：
 
@@ -21,13 +21,13 @@
 
 | 目录 | 对应版本 | 译文基于的原文 |
 |---|---|---|
-| [`0.x/`](0.x/documentation.md) | Laravel for Go 0.x | 2026-12-07 的官方文档 |
+| [`0.x/`](0.x/readme.md) | Laravel for Go 0.x | 2026-12-07 的官方文档 |
 
 ## 仓库结构
 
 ```text
 0.x/                 0.x 版本的译文，文件名与官方文档的页面地址一致
-  documentation.md   目录页
+  readme.md          目录页
   installation.md    对应 https://laravel.com/go/docs/installation
   ...
 GLOSSARY.md          术语表
